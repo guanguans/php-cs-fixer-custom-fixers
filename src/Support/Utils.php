@@ -224,6 +224,7 @@ final class Utils
                 '/\-overview\.md$/',
                 // '/zhlint\-.*\..*$/', // Exclude temporary files created by `zhlint` in the current working directory.
             ])
+            ->filter(static fn (\SplFileInfo $splFileInfo): bool => self::isTextFile($splFileInfo))
             ->ignoreDotFiles(false)
             ->ignoreUnreadableDirs(false)
             ->ignoreVCS(true)
