@@ -8,6 +8,16 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+<a name="1.4.0"></a>
+## [1.4.0] - 2026-12-16
+### 🐞 Bug Fixes
+- **fixer:** disable Xdebug when running Pint ([32a7623](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/32a7623))
+
+### 💅 Code Refactorings
+- **command-line-tool:** consolidate dependency contracts and default command ([b2e59b6](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/b2e59b6))
+- **fixer:** simplify code samples in AggregateCommandLineToolFixer ([5a179e5](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/5a179e5))
+
+
 <a name="1.3.9"></a>
 ## [1.3.9] - 2026-12-16
 ### ✨ Features
@@ -372,7 +382,8 @@ All notable changes to this project will be documented in this file.
 - Merge pull request [#1](https://github.com/guanguans/php-cs-fixer-custom-fixers/issues/1) from guanguans/dependabot/github_actions/actions/cache-5
 
 
-[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.9...HEAD
+[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.4.0...HEAD
+[1.4.0]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.9...1.4.0
 [1.3.9]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.8...1.3.9
 [1.3.8]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.7...1.3.8
 [1.3.7]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.6...1.3.7
