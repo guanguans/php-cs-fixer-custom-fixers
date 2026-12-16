@@ -1,0 +1,94 @@
+src/Fixer/CommandLineTool/SqlfluffFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/ShfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/PintFixer.php
+  s_46c6b4ca03deed::t_5145d63ffce78b 32-41,43-44
+  s_46c6b4ca03deed::t_8e9ecedd0c5c84 42
+  s_46c6b4ca03deed::t_c2ae209db2d32e 45
+  h_f374ed0b3ee0f5 27
+src/Fixer/CommandLineTool/TombiFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/ZhlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/Concern/DefinitionOfExtensions.php
+  h_f374ed0b3ee0f5 16,41,58
+src/Fixer/Concern/DependencyName.php
+  h_f374ed0b3ee0f5 17
+src/Fixer/CommandLineTool/AutocorrectFixer.php
+  h_f374ed0b3ee0f5 21
+src/Exception/ProcessFailedException.php
+  h_f374ed0b3ee0f5 67
+src/Fixer/CommandLineTool/BladeFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/DockerfmtFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/DotenvLinterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/XmllintFixer.php
+  h_f374ed0b3ee0f5 29
+src/Fixer/CommandLineTool/TextlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/SortPackageJsonFixer.php
+  h_f374ed0b3ee0f5 21
+src/Contract/DependencyContract.php
+  h_f374ed0b3ee0f5 19,21
+  s_46c6b4ca03deed::t_8dd44ba3da8541 22
+src/Fixer/CommandLineTool/LintMdFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/TyposFixer.php
+  h_f374ed0b3ee0f5 25,61-68
+src/Fixer/CommandLineTool/FtfyFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/MarkdownlintFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/YamlfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/PanguFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 19,25
+  s_46c6b4ca03deed::t_24b3b0e34f20cc 54
+  s_46c6b4ca03deed::t_d45e69137999a6 58
+src/Fixer/InlineHtml/SqlOfPhpmyadminSqlParserFixer.php
+  s_46c6b4ca03deed::t_cdad8ce7a0bc13 60-69,71-72
+  s_46c6b4ca03deed::t_1eff749eeef683 70
+  s_46c6b4ca03deed::t_e56f50a5f4874a 73
+  h_f374ed0b3ee0f5 16,35
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Support/ComposerScripts.php
+  h_f374ed0b3ee0f5 22,221,530
+src/Fixer/InlineHtml/SqlOfDoctrineSqlFormatterFixer.php
+  h_f374ed0b3ee0f5 18,31
+  s_46c6b4ca03deed::t_f26f66b7f60a77 54
+  s_46c6b4ca03deed::t_e928cb1b40fabb 41-50,52-53
+  s_46c6b4ca03deed::t_31cc553f1c6721 51
+src/Fixer/CommandLineTool/MarkdownlintCli2Fixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 220,228-241
+src/Fixer/CommandLineTool/SqruffFixer.php
+  h_f374ed0b3ee0f5 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f983d18bd647c645c71972b7ce2b1441a589650",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_46c6b4ca03deed": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797413852985",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
