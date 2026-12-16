@@ -19,6 +19,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\AutocorrectFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\BladeFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DockerfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
@@ -55,6 +56,7 @@ return (new Config)
         // AggregateCommandLineToolFixer::name() => AggregateCommandLineToolFixer::configurationSample(),
 
         AutocorrectFixer::name() => true,
+        FtfyFixer::name() => true,
         LintMdFixer::name() => true,
         // MarkdownlintCli2Fixer::name() => true,
         MarkdownlintFixer::name() => true,

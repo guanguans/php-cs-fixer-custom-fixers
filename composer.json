@@ -19,6 +19,7 @@
         "dockerfmt",
         "doctrine-sql-formatter",
         "dotenv-linter",
+        "ftfy",
         "lint-md",
         "markdownlint",
         "markdownlint-cli2",

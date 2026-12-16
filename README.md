@@ -416,6 +416,40 @@ Sample3: configuration(`['options' => ['--plain' => true]]`)
 </details>
 
 <details>
+<summary><b>FtfyFixer</b></summary>
+
+Format `txt` files using [`ftfy`](https://github.com/rspeer/python-ftfy).
+
+Risky: it depends on the configuration of `ftfy`.
+
+Configuration options:
+
+- `command` (`string[]`): the command to run and its arguments listed as separate entries; defaults to `['ftfy']`
+- `cwd` (`null`, `string`): the working directory or null to use the working dir of the current PHP process; defaults to `null`
+- `env` (`array`): the environment variables or null to use the same environment as the current PHP process; defaults to `[]`
+- `extensions` (`string[]`): the supported file extensions are used for formatting; defaults to `['txt', 'text', 'md', 'markdown']`
+- `input` (`null`, `string`): the input as stream resource, scalar or \Traversable, or null for no input; defaults to `null`
+- `options` (`array`): the command options to run listed as separate entries; defaults to `[]`
+- `single_blank_line_at_eof` (`'\n'`, `'\r\n'`, `null`): the line ending to use at the end of the file; defaults to `null`
+- `skip_paths` (`string[]`): list of paths to skip; defaults to `[]`
+- `timeout` (`float`, `int`, `null`): the timeout in seconds or null to disable; defaults to `10`
+
+Sample1: configuration(`default`)
+
+```diff
+-(à¸‡'âŒ£')à¸‡
++(ง'⌣')ง
+```
+
+Sample2: configuration(`['options' => ['--guess' => true]]`)
+
+```diff
+-(à¸‡'âŒ£')à¸‡
++(ง'⌣')ง
+```
+</details>
+
+<details>
 <summary><b>LintMdFixer</b></summary>
 
 Format `md` files using [`lint-md`](https://github.com/lint-md/lint-md).

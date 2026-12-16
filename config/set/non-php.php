@@ -18,6 +18,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\AutocorrectFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\BladeFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DockerfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
@@ -78,6 +79,7 @@ return ECSConfig::configure()
     // ])
     ->withRules([
         AutocorrectFixer::class,
+        FtfyFixer::class,
         LintMdFixer::class,
         // MarkdownlintCli2Fixer::class,
         MarkdownlintFixer::class,

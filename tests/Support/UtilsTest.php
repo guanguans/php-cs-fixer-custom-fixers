@@ -28,6 +28,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\AutocorrectFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\BladeFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DockerfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
@@ -233,6 +234,7 @@ it('can get first see doc for object or class', function (): void {
         BladeFormatterFixer::class => 'https://github.com/shufo/blade-formatter',
         DockerfmtFixer::class => 'https://github.com/reteps/dockerfmt',
         DotenvLinterFixer::class => 'https://github.com/dotenv-linter/dotenv-linter',
+        FtfyFixer::class => 'https://github.com/rspeer/python-ftfy',
         LintMdFixer::class => 'https://github.com/lint-md/lint-md',
         MarkdownlintCli2Fixer::class => 'https://github.com/DavidAnson/markdownlint-cli2',
         MarkdownlintFixer::class => 'https://github.com/igorshubovych/markdownlint-cli',
