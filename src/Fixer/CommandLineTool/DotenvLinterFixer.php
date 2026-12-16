@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/dotenv-linter/dotenv-linter
  */
-final class DotenvLinterFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class DotenvLinterFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -89,7 +84,7 @@ final class DotenvLinterFixer extends AbstractCommandLineToolFixer implements De
      */
     protected function defaultCommand(): array
     {
-        return [$this->getDependencyName(), 'fix'];
+        return [...parent::defaultCommand(), 'fix'];
     }
 
     protected function requiredOptions(): array

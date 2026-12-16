@@ -13,9 +13,6 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
 use PhpCsFixer\Preg;
@@ -23,10 +20,8 @@ use PhpCsFixer\Preg;
 /**
  * @see https://github.com/zhlint-project/zhlint
  */
-final class ZhlintFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class ZhlintFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /** @noinspection ClassOverridesFieldOfSuperClassInspection */
     protected bool $isTemporaryMirrorFileCreatedInOriginalDirectory = true;
 
@@ -99,14 +94,6 @@ final class ZhlintFixer extends AbstractCommandLineToolFixer implements Dependen
             ),
             new FileSpecificCodeSample($txt, $this, [self::OPTIONS => ['--config' => null]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

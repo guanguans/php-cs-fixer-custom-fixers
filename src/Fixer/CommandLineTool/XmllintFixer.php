@@ -13,9 +13,6 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use PhpCsFixer\FixerConfiguration\FixerOptionBuilder;
 use PhpCsFixer\FixerConfiguration\FixerOptionInterface;
@@ -29,10 +26,8 @@ use PhpCsFixer\Preg;
  *     wrap_attributes_min_attrs: int,
  * } $configuration
  */
-final class XmllintFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class XmllintFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @see blade-formatter --help
      *
@@ -95,14 +90,6 @@ final class XmllintFixer extends AbstractCommandLineToolFixer implements Depende
             ),
             new FileSpecificCodeSample($xml, $this, [self::OPTIONS => ['--noblanks' => true]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

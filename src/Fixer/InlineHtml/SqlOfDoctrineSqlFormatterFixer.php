@@ -15,8 +15,9 @@ namespace Guanguans\PhpCsFixerCustomFixers\Fixer\InlineHtml;
 
 use Doctrine\SqlFormatter\NullHighlighter;
 use Doctrine\SqlFormatter\SqlFormatter;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
+use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractInlineHtmlFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyComposerCommand;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use PhpCsFixer\FixerConfiguration\FixerOptionBuilder;
 use PhpCsFixer\FixerConfiguration\FixerOptionInterface;
@@ -28,12 +29,14 @@ use PhpCsFixer\FixerConfiguration\FixerOptionInterface;
  *     indent_string: string,
  * } $configuration
  */
-final class SqlOfDoctrineSqlFormatterFixer extends AbstractInlineHtmlFixer implements DependencyNameContract
+final class SqlOfDoctrineSqlFormatterFixer extends AbstractInlineHtmlFixer implements DependencyContract
 {
+    use DependencyComposerCommand;
+
     /** @api */
     public const INDENT_STRING = 'indent_string';
 
-    public function getDependencyName(): string
+    public function dependencyName(): string
     {
         return 'doctrine/sql-formatter';
     }

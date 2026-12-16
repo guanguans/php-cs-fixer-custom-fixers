@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\Concern;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
+use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract;
 use PhpCsFixer\FixerDefinition\FixerDefinition;
 use PhpCsFixer\FixerDefinition\FixerDefinitionInterface;
 
@@ -38,8 +38,8 @@ trait DefinitionOfExtensions
         $firstExtension = $this->firstExtension();
         '*' === $firstExtension and $firstExtension = 'any';
 
-        return $this instanceof DependencyNameContract
-            ? "Format `$firstExtension` files using `{$this->getDependencyName()}`."
+        return $this instanceof DependencyContract
+            ? "Format `$firstExtension` files using `{$this->dependencyName()}`."
             : "Format `$firstExtension` files.";
     }
 
@@ -55,8 +55,8 @@ trait DefinitionOfExtensions
 
     protected function riskyDescription(): string
     {
-        return $this instanceof DependencyNameContract
-            ? "It depends on the configuration of `{$this->getDependencyName()}`."
+        return $this instanceof DependencyContract
+            ? "It depends on the configuration of `{$this->dependencyName()}`."
             : 'It depends on the configuration.';
     }
 }

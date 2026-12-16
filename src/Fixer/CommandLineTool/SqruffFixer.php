@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/quarylabs/sqruff
  */
-final class SqruffFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class SqruffFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -76,7 +71,7 @@ final class SqruffFixer extends AbstractCommandLineToolFixer implements Dependen
      */
     protected function defaultCommand(): array
     {
-        return [$this->getDependencyName(), 'fix'];
+        return [...parent::defaultCommand(), 'fix'];
     }
 
     protected function requiredOptions(): array

@@ -80,6 +80,7 @@ return RectorConfig::configure()
         ],
         RemoveAnnotationRector::class => [
             __DIR__.'/src/Fixer/CommandLineTool/*Fixer.php',
+            __DIR__.'/src/Fixer/Concern/DependencyComposerCommand.php',
         ],
         RemoveUnusedPrivateMethodRector::class => [
             __DIR__.'/src/Fixer/*/*Fixer.php',

@@ -656,9 +656,9 @@ Sample2: configuration(`['options' => ['--version' => false]]`)
 <details>
 <summary><b>PintFixer</b></summary>
 
-Format `php` files using [`pint`](https://github.com/laravel/pint).
+Format `php` files using [`laravel/pint`](https://github.com/laravel/pint).
 
-Risky: it depends on the configuration of `pint`.
+Risky: it depends on the configuration of `laravel/pint`.
 
 Configuration options:
 

@@ -16,7 +16,9 @@ namespace Guanguans\PhpCsFixerCustomFixers\Contract;
 /**
  * @see https://github.com/deptrac/deptrac/blob/4.x/src/Contract/Dependency/DependencyInterface.php
  */
-interface DependencyNameContract
+interface DependencyContract
 {
-    public function getDependencyName(): string;
+    public function dependencyName(): string;
+
+    public function dependencyCommand(): string;
 }

@@ -13,19 +13,14 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/reteps/dockerfmt
  * @see https://github.com/hadolint/hadolint
  */
-final class DockerfmtFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class DockerfmtFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -70,14 +65,6 @@ final class DockerfmtFixer extends AbstractCommandLineToolFixer implements Depen
             ),
             new FileSpecificCodeSample($dockerfile, $this, [self::OPTIONS => ['--indent' => 2]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

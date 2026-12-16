@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/DavidAnson/markdownlint-cli2
  */
-final class MarkdownlintCli2Fixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class MarkdownlintCli2Fixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -72,14 +67,6 @@ final class MarkdownlintCli2Fixer extends AbstractCommandLineToolFixer implement
             ),
             new FileSpecificCodeSample($md, $this, [self::OPTIONS => ['--no-globs' => true]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

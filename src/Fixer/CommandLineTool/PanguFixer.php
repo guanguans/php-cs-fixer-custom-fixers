@@ -13,17 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/vinta/pangu.js
  */
-final class PanguFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class PanguFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
     protected bool $isUsingProcessOutput = true;
 
     /**
@@ -70,7 +66,7 @@ final class PanguFixer extends AbstractCommandLineToolFixer implements Dependenc
      */
     protected function defaultCommand(): array
     {
-        return [$this->getDependencyName(), '--file'];
+        return [...parent::defaultCommand(), '--file'];
     }
 
     protected function requiredOptions(): array

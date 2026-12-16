@@ -45,7 +45,10 @@ trait ConfigurableOfCommand
     /**
      * @return list<string>
      */
-    abstract protected function defaultCommand(): array;
+    protected function defaultCommand(): array
+    {
+        return [$this->dependencyName()];
+    }
 
     /**
      * @return list<null|scalar>
@@ -98,13 +101,39 @@ trait ConfigurableOfCommand
                     throw new MissingOptionsException('Invalid configuration for command, it must not be empty.');
                 }
 
+                self::presetEnvironment();
+
                 return array_map(
-                    static fn (string $v): string => str_contains($v, \DIRECTORY_SEPARATOR) || \in_array($v, ['fix', 'format'], true)
-                        ? $v
-                        : (string) (new ExecutableFinder)->find($v, $v),
+                    static fn (string $v): string => (
+                        str_contains($v, \DIRECTORY_SEPARATOR) || str_starts_with($v, '-') || \in_array($v, ['fix', 'format'], true)
+                    ) ? $v : (string) (new ExecutableFinder)->find($v, $v),
                     $value,
                 );
             })
             ->getOption();
+    }
+
+    /**
+     * @see \Symfony\Component\Process\ExecutableFinder::find()
+     * @see vendor/bin/sql-formatter
+     */
+    private static function presetEnvironment(): void
+    {
+        $vendorBinDir = implode(\DIRECTORY_SEPARATOR, [getcwd(), 'vendor', 'bin']);
+
+        foreach (['PATH', 'Path'] as $name) {
+            $value = getenv($name);
+
+            if ($value && str_contains($value, $vendorBinDir)) {
+                $newValue = collect(explode(\PATH_SEPARATOR, $value))
+                    ->reject(static fn (string $dir): bool => $dir === $vendorBinDir)
+                    ->push($vendorBinDir)
+                    ->implode(\PATH_SEPARATOR);
+
+                putenv("$name=$newValue");
+
+                break;
+            }
+        }
     }
 }

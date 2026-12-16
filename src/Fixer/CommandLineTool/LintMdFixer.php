@@ -13,19 +13,14 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/lint-md/lint-md
  * @see https://github.com/lint-md/cli
  */
-final class LintMdFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class LintMdFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -76,14 +71,6 @@ final class LintMdFixer extends AbstractCommandLineToolFixer implements Dependen
                 [self::OPTIONS => ['--suppress-warnings' => true]],
             ),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

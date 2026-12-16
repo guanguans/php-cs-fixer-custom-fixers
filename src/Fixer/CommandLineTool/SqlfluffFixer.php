@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/sqlfluff/sqlfluff
  */
-final class SqlfluffFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class SqlfluffFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -76,7 +71,7 @@ final class SqlfluffFixer extends AbstractCommandLineToolFixer implements Depend
      */
     protected function defaultCommand(): array
     {
-        return [$this->getDependencyName(), 'format'];
+        return [...parent::defaultCommand(), 'format'];
     }
 
     protected function requiredOptions(): array

@@ -13,9 +13,6 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use Guanguans\PhpCsFixerCustomFixers\Support\SplFileInfo;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
@@ -25,21 +22,11 @@ use Illuminate\Support\Str;
 /**
  * @see https://github.com/crate-ci/typos
  */
-final class TyposFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class TyposFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     public function supports(\SplFileInfo $file): bool
     {
         return parent::supports($file) && Utils::isTextFile($file);
-    }
-
-    /**
-     * @noinspection PhpMissingParentCallCommonInspection
-     */
-    public function makeDummySplFileInfo(): SplFileInfo
-    {
-        return Utils::createDummyFixerTemporaryFileInfo($this, null, null, null, Str::random());
     }
 
     // /**
@@ -72,6 +59,14 @@ final class TyposFixer extends AbstractCommandLineToolFixer implements Dependenc
     }
 
     /**
+     * @noinspection PhpMissingParentCallCommonInspection
+     */
+    public function makeDummySplFileInfo(): SplFileInfo
+    {
+        return Utils::createDummyFixerTemporaryFileInfo($this, null, null, null, Str::random());
+    }
+
+    /**
      * ```shell
      * typos --type-list
      * ```.
@@ -100,14 +95,6 @@ final class TyposFixer extends AbstractCommandLineToolFixer implements Dependenc
             ),
             new FileSpecificCodeSample($txt, $this, [self::OPTIONS => ['--sort' => true]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

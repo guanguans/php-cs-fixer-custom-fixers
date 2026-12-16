@@ -13,7 +13,6 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Exception;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
 use Guanguans\PhpCsFixerCustomFixers\Contract\ThrowableContract;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\AbstractCommandLineToolFixer;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
@@ -65,10 +64,7 @@ final class ProcessFailedException extends ProcessProcessFailedException impleme
                 $message[] = "You can refer to the link [$link] to install the command line tool.";
             }
 
-            if ($fixer instanceof DependencyCommandContract) {
-                $message[] = "Or try to run the command [{$fixer->dependencyCommand()}].";
-            }
-
+            $message[] = "Or try to run the command [{$fixer->dependencyCommand()}].";
             $this->message .= \PHP_EOL.\PHP_EOL.implode(\PHP_EOL, $message);
         }
     }

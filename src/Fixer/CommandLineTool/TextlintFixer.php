@@ -13,9 +13,6 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
@@ -23,10 +20,8 @@ use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
  * @see https://github.com/textlint/textlint/wiki/Collection-of-textlint-rule
  * @see https://github.com/sapegin/textlint-rule-terminology
  */
-final class TextlintFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class TextlintFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -65,14 +60,6 @@ final class TextlintFixer extends AbstractCommandLineToolFixer implements Depend
             ),
             new FileSpecificCodeSample($txt, $this, [self::OPTIONS => ['--no-color' => true, '--rule' => 'terminology']]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/mvdan/sh
  */
-final class ShfmtFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class ShfmtFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /** @noinspection ClassOverridesFieldOfSuperClassInspection */
     protected bool $isPostTemporaryMirrorFilePathCommand = true;
 
@@ -76,14 +71,6 @@ final class ShfmtFixer extends AbstractCommandLineToolFixer implements Dependenc
             ),
             new FileSpecificCodeSample($sh, $this, [self::OPTIONS => ['--minify' => true]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

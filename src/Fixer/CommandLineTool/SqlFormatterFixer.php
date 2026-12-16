@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/sql-formatter-org/sql-formatter
  */
-final class SqlFormatterFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class SqlFormatterFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -70,44 +65,10 @@ final class SqlFormatterFixer extends AbstractCommandLineToolFixer implements De
         ];
     }
 
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        $this->presetEnvironment();
-
-        return [$this->getDependencyName()];
-    }
-
     protected function requiredOptions(): array
     {
         return [
             '--fix' => true,
         ];
-    }
-
-    /**
-     * @see \Symfony\Component\Process\ExecutableFinder::find()
-     * @see vendor/bin/sql-formatter
-     */
-    private function presetEnvironment(): void
-    {
-        $vendorBinDir = implode(\DIRECTORY_SEPARATOR, [getcwd(), 'vendor', 'bin']);
-
-        foreach (['PATH', 'Path'] as $name) {
-            $value = getenv($name);
-
-            if ($value && str_contains($value, $vendorBinDir)) {
-                $newValue = collect(explode(\PATH_SEPARATOR, $value))
-                    ->reject(static fn (string $dir): bool => $dir === $vendorBinDir)
-                    ->push($vendorBinDir)
-                    ->implode(\PATH_SEPARATOR);
-
-                putenv("$name=$newValue");
-
-                break;
-            }
-        }
     }
 }

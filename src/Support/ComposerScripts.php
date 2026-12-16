@@ -19,8 +19,7 @@ declare(strict_types=1);
 namespace Guanguans\PhpCsFixerCustomFixers\Support;
 
 use Composer\Script\Event;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
+use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixers;
 use Illuminate\Support\Collection;
@@ -219,7 +218,13 @@ final class ComposerScripts
         self::requireAutoload($event, true);
 
         collect(Fixers::make()/* ->dependencyCommands() */)
-            ->filter(static fn (AbstractFixer $fixer): bool => $fixer instanceof DependencyCommandContract)
+            ->filter(
+                static fn (AbstractFixer $fixer): bool => $fixer instanceof DependencyContract
+                    && collect($fixer->getDefinition()->getCodeSamples())->first(
+                        static fn (CodeSampleInterface $codeSample): bool => $codeSample instanceof VersionSpecificCodeSampleInterface
+                            ? $codeSample->isSuitableFor(\PHP_VERSION_ID) : true
+                    )
+            )
             ->groupBy(static function (AbstractFixer $fixer) {
                 $command = Str::of($fixer->dependencyCommand());
 
@@ -229,6 +234,7 @@ final class ComposerScripts
 
                 return (string) $command;
             })
+            ->reject(static fn (Collection $_, string $group): bool => 'true' === getenv('GITHUB_ACTIONS') && 'composer require' === $group)
             ->mapWithKeys(static fn (Collection $fixers): array => [
                 \sprintf(
                     'Installing command line %s for %s:',
@@ -286,7 +292,7 @@ final class ComposerScripts
                 [
                     $keywordContent = trim(
                         array_reduce(
-                            collect(Fixers::make()->getDependencyNames())
+                            collect(Fixers::make()->dependencyNames())
                                 ->reject(static fn (string $dependencyName): bool => \in_array(
                                     $dependencyName,
                                     [
@@ -528,7 +534,7 @@ final class ComposerScripts
     {
         $summary = $fixer->getDefinition()->getSummary();
 
-        if (!$fixer instanceof DependencyNameContract) {
+        if (!$fixer instanceof DependencyContract) {
             return $summary;
         }
 
@@ -538,7 +544,7 @@ final class ComposerScripts
             return $summary;
         }
 
-        return str_replace($name = "`{$fixer->getDependencyName()}`", "[$name]($see)", $summary);
+        return str_replace($name = "`{$fixer->dependencyName()}`", "[$name]($see)", $summary);
     }
 
     private static function diff(string $from, string $to): string

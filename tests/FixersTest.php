@@ -27,7 +27,7 @@ it('can get dependency commands', function (): void {
 })->group(__DIR__, __FILE__);
 
 it('can get dependency names', function (): void {
-    expect(Fixers::make())->getDependencyNames()->toBeArray()->toBeTruthy();
+    expect(Fixers::make())->dependencyNames()->toBeArray()->toBeTruthy();
 })->group(__DIR__, __FILE__);
 
 it('can get extension patterns', function (): void {

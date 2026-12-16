@@ -13,19 +13,14 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/tombi-toml/tombi
  * @see https://github.com/tox-dev/toml-fmt
  */
-final class TombiFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class TombiFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -91,7 +86,7 @@ final class TombiFixer extends AbstractCommandLineToolFixer implements Dependenc
      */
     protected function defaultCommand(): array
     {
-        return [$this->getDependencyName(), 'format'];
+        return [...parent::defaultCommand(), 'format'];
     }
 
     protected function requiredOptions(): array

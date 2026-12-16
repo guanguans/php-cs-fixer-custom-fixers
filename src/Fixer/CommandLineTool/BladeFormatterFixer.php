@@ -13,18 +13,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyCommandContract;
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 
 /**
  * @see https://github.com/shufo/blade-formatter
  */
-final class BladeFormatterFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
+final class BladeFormatterFixer extends AbstractCommandLineToolFixer
 {
-    use DependencyName;
-
     /**
      * @codeCoverageIgnore
      */
@@ -77,14 +72,6 @@ final class BladeFormatterFixer extends AbstractCommandLineToolFixer implements 
             ),
             new FileSpecificCodeSample($blade, $this, [self::OPTIONS => ['--extra-liners' => true, '--indent-size' => 2]]),
         ];
-    }
-
-    /**
-     * @return list<string>
-     */
-    protected function defaultCommand(): array
-    {
-        return [$this->getDependencyName()];
     }
 
     protected function requiredOptions(): array

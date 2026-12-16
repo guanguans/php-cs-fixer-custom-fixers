@@ -13,7 +13,7 @@ parameters:
             path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
 
         -
-            message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixer\\CommandLineTool\\AbstractCommandLineToolFixer@anonymous/Fixer/CommandLineTool/AggregateCommandLineToolFixer\.php\:222\:\:getShortName\(\) should return string but returns mixed\.$#'
+            message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixer\\CommandLineTool\\AbstractCommandLineToolFixer@anonymous/Fixer/CommandLineTool/AggregateCommandLineToolFixer\.php\:220\:\:getShortName\(\) should return string but returns mixed\.$#'
             count: 1
             path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
 
@@ -48,17 +48,17 @@ parameters:
             path: ../src/Fixers.php
 
         -
+            message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixers\:\:dependencyNames\(\) should return list\<string\> but returns array\.$#'
+            count: 1
+            path: ../src/Fixers.php
+
+        -
             message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixers\:\:extensionPatterns\(\) should return list\<string\> but returns array\.$#'
             count: 1
             path: ../src/Fixers.php
 
         -
             message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixers\:\:extensions\(\) should return list\<string\> but returns array\.$#'
-            count: 1
-            path: ../src/Fixers.php
-
-        -
-            message: '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixers\:\:getDependencyNames\(\) should return list\<string\> but returns array\.$#'
             count: 1
             path: ../src/Fixers.php
 

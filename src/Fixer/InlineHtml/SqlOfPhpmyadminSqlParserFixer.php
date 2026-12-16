@@ -13,8 +13,9 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\InlineHtml;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
+use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractInlineHtmlFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyComposerCommand;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use PhpCsFixer\FixerConfiguration\FixerOptionBuilder;
 use PhpMyAdmin\SqlParser\Utils\Formatter;
@@ -32,8 +33,10 @@ use PhpMyAdmin\SqlParser\Utils\Formatter;
  *     remove_comments: bool,
  * } $configuration
  */
-final class SqlOfPhpmyadminSqlParserFixer extends AbstractInlineHtmlFixer implements DependencyNameContract
+final class SqlOfPhpmyadminSqlParserFixer extends AbstractInlineHtmlFixer implements DependencyContract
 {
+    use DependencyComposerCommand;
+
     /** @api */
     public const CLAUSE_NEWLINE = 'clause_newline';
 
@@ -52,7 +55,7 @@ final class SqlOfPhpmyadminSqlParserFixer extends AbstractInlineHtmlFixer implem
     /** @api */
     public const REMOVE_COMMENTS = 'remove_comments';
 
-    public function getDependencyName(): string
+    public function dependencyName(): string
     {
         return 'phpmyadmin/sql-parser';
     }

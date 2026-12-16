@@ -17,11 +17,9 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
-use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractConfigurableFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractInlineHtmlFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\AllowRisky;
-use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\HighestPriority;
 use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils as PhpCsFixerCustomFixersUtils;
@@ -219,13 +217,20 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
          *     is_temporary_mirror_file_created_in_original_directory: bool,
          * } $configuration
          */
-        return new class($this) extends AbstractCommandLineToolFixer implements DependencyNameContract {
-            use DependencyName;
+        return new class($this) extends AbstractCommandLineToolFixer {
             private AggregateCommandLineToolFixer $aggregateCommandLineToolFixer;
 
             public function getName(): string
             {
                 return "{$this->aggregateCommandLineToolFixer->getName()}/{$this->getShortName()}";
+            }
+
+            /**
+             * @codeCoverageIgnore
+             */
+            public function dependencyCommand(): string
+            {
+                return 'null';
             }
 
             public function __construct(AggregateCommandLineToolFixer $aggregateCommandLineToolFixer)
@@ -256,14 +261,6 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
             protected function codeSamples(): array
             {
                 return []; // @codeCoverageIgnore
-            }
-
-            /**
-             * @return list<string>
-             */
-            protected function defaultCommand(): array
-            {
-                return ['null'];
             }
 
             protected function requiredOptions(): array

@@ -66,7 +66,7 @@ final class Fixers implements \IteratorAggregate
     /**
      * @return list<string>
      */
-    public function getDependencyNames(): array
+    public function dependencyNames(): array
     {
         return collect($this->aggregate(Pluralizer::singular(__FUNCTION__)))
             ->sort(static fn (string $a, string $b): int => strcasecmp($a, $b))

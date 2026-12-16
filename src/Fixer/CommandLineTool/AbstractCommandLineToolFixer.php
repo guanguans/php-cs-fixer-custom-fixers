@@ -16,11 +16,13 @@ declare(strict_types=1);
 
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool;
 
+use Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract;
 use Guanguans\PhpCsFixerCustomFixers\Exception\ProcessFailedException;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\AbstractInlineHtmlFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\Concern\ConfigurableOfCommand;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\Concern\ConfigurableOfOptions;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\Concern\HasTemporaryMirrorFile;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\DependencyName;
 use Guanguans\PhpCsFixerCustomFixers\Support\Utils;
 use PhpCsFixer\FixerConfiguration\FixerOptionBuilder;
 use Symfony\Component\Process\Process;
@@ -49,10 +51,11 @@ use Symfony\Component\Process\Process;
  *     extensions: non-empty-list<string>,
  * } $configuration
  */
-abstract class AbstractCommandLineToolFixer extends AbstractInlineHtmlFixer
+abstract class AbstractCommandLineToolFixer extends AbstractInlineHtmlFixer implements DependencyContract
 {
     use ConfigurableOfCommand;
     use ConfigurableOfOptions;
+    use DependencyName;
     use HasTemporaryMirrorFile;
 
     /** @see \Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\Concern\ConfigurableOfCommand */

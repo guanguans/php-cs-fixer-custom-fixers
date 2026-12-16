@@ -14,13 +14,13 @@ declare(strict_types=1);
 namespace Guanguans\PhpCsFixerCustomFixers\Fixer\Concern;
 
 /**
- * @see \Guanguans\PhpCsFixerCustomFixers\Contract\DependencyNameContract
+ * @see \Guanguans\PhpCsFixerCustomFixers\Contract\DependencyContract
  *
  * @mixin \Guanguans\PhpCsFixerCustomFixers\Fixer\Concern\ConcreteName
  */
 trait DependencyName
 {
-    public function getDependencyName(): string
+    public function dependencyName(): string
     {
         return $this->getShortKebabName();
     }
