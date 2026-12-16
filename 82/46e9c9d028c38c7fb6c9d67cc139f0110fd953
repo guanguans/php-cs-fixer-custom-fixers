@@ -1,0 +1,123 @@
+src/Fixer/CommandLineTool/MarkdownlintCli2Fixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/TombiFixer.php
+  s_46c6b4ca03deed::t_02fef964bd9cf0 89
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/SortPackageJsonFixer.php
+  h_f374ed0b3ee0f5 21
+tests/FixersTest.php
+  h_f374ed0b3ee0f5 30
+src/Fixer/CommandLineTool/MarkdownlintFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/InlineHtml/SqlOfDoctrineSqlFormatterFixer.php
+  h_f374ed0b3ee0f5 18,20,32,35,39
+  s_46c6b4ca03deed::t_75265ee8054f31 34
+src/Support/ComposerScripts.php
+  h_f374ed0b3ee0f5 22,221,288,530,540
+baselines/return.type.neon
+  h_f374ed0b3ee0f5 16,51,56,61
+src/Fixer/CommandLineTool/DotenvLinterFixer.php
+  h_f374ed0b3ee0f5 21,87
+src/Fixer/Concern/DependencyComposerCommand.php
+  h_f374ed0b3ee0f5 14,17-18,21,29
+  s_46c6b4ca03deed::t_ebe7fe9fcb9f32 23-27,30-34,36
+  s_46c6b4ca03deed::t_fe52b07217d987 37
+  s_46c6b4ca03deed::t_e42973f9315fb0 19
+  s_46c6b4ca03deed::t_065c7c21e84ccf 28
+  s_46c6b4ca03deed::t_6519bdc593ae12 35
+rector.dist.php
+  s_46c6b4ca03deed::t_19dd4486eed43a 82
+src/Fixer/CommandLineTool/DockerfmtFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/TextlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/YamlfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/Concern/DependencyName.php
+  h_f374ed0b3ee0f5 17,23
+src/Fixer/CommandLineTool/AutocorrectFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 19,25
+  s_46c6b4ca03deed::t_24b3b0e34f20cc 54
+  s_46c6b4ca03deed::t_d45e69137999a6 58
+src/Fixer/CommandLineTool/PanguFixer.php
+  h_f374ed0b3ee0f5 21
+  s_46c6b4ca03deed::t_a5c4623d0fb83d 69
+src/Fixer/CommandLineTool/BladeFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/ZhlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/ShfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Exception/ProcessFailedException.php
+  h_f374ed0b3ee0f5 67
+src/Fixer/CommandLineTool/Concern/ConfigurableOfCommand.php
+  s_46c6b4ca03deed::t_71206641ccf69a 108
+  s_46c6b4ca03deed::t_5222ad044c2ba7 107
+  s_46c6b4ca03deed::t_82c761e1fe2a38 109
+  s_46c6b4ca03deed::t_088dbb58cc1d0a 115-138
+  s_46c6b4ca03deed::t_b32c0ff282f5ac 48-51
+  h_f374ed0b3ee0f5 104-105
+src/Fixer/CommandLineTool/PintFixer.php
+  s_46c6b4ca03deed::t_b8b8f9c71f6418 93
+  s_46c6b4ca03deed::t_5145d63ffce78b 32-41,43-44
+  s_46c6b4ca03deed::t_88142fb7b90b5c 94
+  s_46c6b4ca03deed::t_8e9ecedd0c5c84 42
+  s_46c6b4ca03deed::t_0ae5f887084437 96
+  s_46c6b4ca03deed::t_d64d735ec47681 95
+  s_46c6b4ca03deed::t_c2ae209db2d32e 45
+  h_f374ed0b3ee0f5 27
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/TyposFixer.php
+  h_f374ed0b3ee0f5 25,61-68
+src/Contract/DependencyContract.php
+  s_46c6b4ca03deed::t_8dd44ba3da8541 22
+  h_f374ed0b3ee0f5 19
+  s_46c6b4ca03deed::t_63a2158963b2e2 21
+src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+  s_46c6b4ca03deed::t_758d63851de304 233
+  h_f374ed0b3ee0f5 220,228-232,234-235
+src/Fixer/InlineHtml/SqlOfPhpmyadminSqlParserFixer.php
+  h_f374ed0b3ee0f5 16,36,39,58
+  s_46c6b4ca03deed::t_3ce3bc7cbfb31c 18
+  s_46c6b4ca03deed::t_f9fff4c7753d88 38
+src/Fixer/CommandLineTool/SqlfluffFixer.php
+  s_46c6b4ca03deed::t_0b02cd7e17285c 74
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/XmllintFixer.php
+  h_f374ed0b3ee0f5 29
+src/Fixers.php
+  h_f374ed0b3ee0f5 69
+src/Fixer/CommandLineTool/SqruffFixer.php
+  s_46c6b4ca03deed::t_badfbc3dae9f6b 74
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/FtfyFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/Concern/DefinitionOfExtensions.php
+  h_f374ed0b3ee0f5 16,41-42,58-59
+src/Fixer/CommandLineTool/LintMdFixer.php
+  h_f374ed0b3ee0f5 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8246e9c9d028c38c7fb6c9d67cc139f0110fd953",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_46c6b4ca03deed": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797413852985",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
