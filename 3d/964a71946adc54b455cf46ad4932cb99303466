@@ -1,0 +1,40 @@
+tests/Feature/CommandLineTool/FtfyFixerTest.php
+  s_5189e6216372a8::t_f8cc15c6495ad5 45
+  h_f374ed0b3ee0f5 1-44,46-49
+src/Fixer/CommandLineTool/FtfyFixer.php
+  s_5189e6216372a8::t_80328b2f8a6910 22
+  s_5189e6216372a8::t_815fe4a239441e 47
+  s_5189e6216372a8::t_c896e385e14cc0 72
+  h_f374ed0b3ee0f5 1-21,23-46,48-56,59,62-71,73-81
+  s_c3ae6bf56dfa24::t_1badd74773d252 57,60-61
+  s_5189e6216372a8::t_3aae67a4bae3a8 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3d964a71946adc54b455cf46ad4932cb99303466",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_5189e6216372a8": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797411842655",
+        "model": "unknown"
+      },
+      "human_author": null
+    },
+    "s_c3ae6bf56dfa24": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797403892842",
+        "model": "unknown"
+      },
+      "human_author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
