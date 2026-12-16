@@ -1,0 +1,51 @@
+phpstan.neon.dist
+  s_c3ae6bf56dfa24::t_bba10a3221e764 206
+tests/Support/UtilsTest.php
+  s_c3ae6bf56dfa24::t_3e39ba6fd329e3 39
+  s_c3ae6bf56dfa24::t_80586fae8a47c7 243
+composer.json
+  s_c3ae6bf56dfa24::t_b1fd551cc24b92 30
+tests/Feature/CommandLineTool/SqlFormatterFixerTest.php
+  h_f374ed0b3ee0f5 1-44,58-59,67-69
+  s_c3ae6bf56dfa24::t_9cdd4d1b23e1cc 45-57
+  s_c3ae6bf56dfa24::t_80844cae6dd5cf 60-66
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  s_c3ae6bf56dfa24::t_4d8cc82d2c3a54 99,101-102
+  s_c3ae6bf56dfa24::t_146d3632a37c26 105
+  s_c3ae6bf56dfa24::t_87a89e4d305058 107
+  h_f374ed0b3ee0f5 1-21,23-37,39-46,48-51,54-58,67-68,70-77,79-91,97,100,106,108-113
+  s_c3ae6bf56dfa24::t_63fd95dbe8d883 98
+  s_c3ae6bf56dfa24::t_be279b1271a74e 47
+  s_c3ae6bf56dfa24::t_2f571c41300918 92
+  s_c3ae6bf56dfa24::t_7104b5872943e7 78,94
+  s_c3ae6bf56dfa24::t_e9e0988fb52384 96,104
+  s_c3ae6bf56dfa24::t_fa124e55658129 69
+  s_c3ae6bf56dfa24::t_33249013fb96df 93,103
+  s_c3ae6bf56dfa24::t_9230ae02a8a0a3 95
+  s_c3ae6bf56dfa24::t_77160461f8a4e8 52-53,59-66
+  s_c3ae6bf56dfa24::t_1699c2812a4540 38
+  s_c3ae6bf56dfa24::t_0ab2a4e878d02d 22
+README.md
+  h_f374ed0b3ee0f5 762-829
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a40389679cc44bf4be117355891d8737e728b6c",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_c3ae6bf56dfa24": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797403892842",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
