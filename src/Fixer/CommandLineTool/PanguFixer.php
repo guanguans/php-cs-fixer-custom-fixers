@@ -24,7 +24,7 @@ use Guanguans\PhpCsFixerCustomFixers\FixerDefinition\FileSpecificCodeSample;
 final class PanguFixer extends AbstractCommandLineToolFixer implements DependencyCommandContract, DependencyNameContract
 {
     use DependencyName;
-    protected bool $useProcessOutput = true;
+    protected bool $isUsingProcessOutput = true;
 
     /**
      * @codeCoverageIgnore

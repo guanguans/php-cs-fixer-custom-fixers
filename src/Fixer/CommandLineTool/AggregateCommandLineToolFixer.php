@@ -62,6 +62,9 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
     /** @api */
     public const IS_TEMPORARY_MIRROR_FILE_CREATED_IN_ORIGINAL_DIRECTORY = 'is_temporary_mirror_file_created_in_original_directory';
 
+    /** @api */
+    public const IS_USING_PROCESS_OUTPUT = 'is_using_process_output';
+
     /** @var non-empty-array<string, \Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\AbstractCommandLineToolFixer> */
     private array $commandLineToolFixers;
 
@@ -72,6 +75,12 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
     {
         return [
             self::CONFIGURATIONS => [
+                [
+                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(FtfyFixer::make()),
+                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(FtfyFixer::make()),
+                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call(FtfyFixer::make()),
+                    self::IS_USING_PROCESS_OUTPUT => true,
+                ],
                 [
                     AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(ShfmtFixer::make()),
                     AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(ShfmtFixer::make()),
@@ -123,6 +132,11 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
         return new FixerDefinition(
             $summary = 'Format `any` files.',
             [
+                new FileSpecificCodeSample(
+                    FtfyFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
+                    FtfyFixer::make(),
+                    self::configurationSample()
+                ),
                 new FileSpecificCodeSample(
                     ShfmtFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
                     ShfmtFixer::make(),
@@ -210,7 +224,7 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
 
                 return $fixer;
             })
-            ->pipe(static fn (Collection $fixers) => collect(Utils::sortFixers($fixers->all())))
+            ->pipe(static fn (Collection $fixers): Collection => collect(Utils::sortFixers($fixers->all())))
             ->mapWithKeys(static fn (AbstractCommandLineToolFixer $fixer): array => [$fixer->getName() => $fixer])
             ->all();
     }
@@ -342,6 +356,27 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
                         /** @param \Symfony\Component\OptionsResolver\OptionsResolver $_ */
                         static fn (/* OptionsResolver */ \ArrayAccess $_, bool $value): bool => $fixer
                             ->isTemporaryMirrorFileCreatedInOriginalDirectory = $value
+                    )
+                    ->getOption();
+            }
+
+            /**
+             * @noinspection PhpUnusedPrivateMethodInspection
+             */
+            private function fixerOptionOfIsUsingProcessOutput(): FixerOptionInterface
+            {
+                $fixer = $this;
+
+                return (new FixerOptionBuilder(
+                    AggregateCommandLineToolFixer::IS_USING_PROCESS_OUTPUT,
+                    'Whether using process output.'
+                ))
+                    ->setAllowedTypes(['bool'])
+                    ->setDefault(false)
+                    ->setNormalizer(
+                        /** @param \Symfony\Component\OptionsResolver\OptionsResolver $_ */
+                        static fn (/* OptionsResolver */ \ArrayAccess $_, bool $value): bool => $fixer
+                            ->isUsingProcessOutput = $value
                     )
                     ->getOption();
             }

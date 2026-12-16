@@ -49,8 +49,8 @@ parameters:
     phpVersion: 70400
     level: max
     editorUrl: 'phpstorm://open?file=%%file%%&line=%%line%%'
-#    errorFormat: symplify
-    errorFormat: friendly
+    errorFormat: symplify
+#    errorFormat: friendly
     friendly:
         lineBefore: 3
         lineAfter: 3

@@ -142,7 +142,14 @@ Configuration options:
 
 - `configurations` (`array[]`): the configurations of the command line tool fixer; required
 
-Sample1: configuration(`['configurations' => [['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample1: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+
+```diff
+-(à¸‡'âŒ£')à¸‡
++(ง'⌣')ง
+```
+
+Sample2: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
  #!/bin/bash
@@ -159,7 +166,7 @@ Sample1: configuration(`['configurations' => [['command' => ['shfmt'], 'options'
  done
 ```
 
-Sample2: configuration(`['configurations' => [['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample3: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
 -nd
@@ -170,38 +177,38 @@ Sample2: configuration(`['configurations' => [['command' => ['shfmt'], 'options'
 +style
 ```
 
-Sample3: configuration(`['configurations' => [['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample4: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
 -3 minute(s) left 中文
 +3 minute(s)left 中文
  
 -case-abbr：Pure JavaScript (a.k.a. Vanilla) 中文
-+case-abbr：Pure JavaScript(a.k.a. Vanilla)中文
++case-abbr:Pure JavaScript(a.k.a. Vanilla)中文
  
 -case-backslash：a \# b 中文\# __中文__ \# 中文 __\#__ __中文__\#中文__\#__
-+case-backslash：a \# b 中文\# __中文__ \# 中文 __\#__ __中文__\#中文 __\#__
++case-backslash:a \# b 中文\# __中文__ \# 中文 __\#__ __中文__\#中文 __\#__
  
 -case-traditional：a「b『c』d」e 中文
-+case-traditional：a “b ‘c’ d” e 中文
++case-traditional:a "b 'c' d" e 中文
  
 -mark-raw：a `b` c `d`e`f` g`h`i 中文
-+mark-raw：a `b` c `d` e `f` g `h` i 中文
++mark-raw:a `b` c `d` e `f` g `h` i 中文
  
 -mark-type：a__[b](x)__c__[ d ](y)__e 中文
-+mark-type：a__[b](x)__c__ [d](y) __e 中文
++mark-type:a__[b](x)__c__ [d](y) __e 中文
  
 -space-brackets：(x)a(b)c (d )e( f) g ( h ) i（j）k （l） m __( a )__ b( __c__ )d(e) 中文
-+space-brackets：(x)a(b)c(d)e(f)g(h)i(j)k(l)m__(a)__b(__c__)d(e)中文
++space-brackets:(x)a(b)c(d)e(f)g(h)i(j)k(l)m__(a)__b(__c__)d(e)中文
  
 -space-punctuation：中文 。 中文(中文)中文。中文 . 中文（中文）中文.
-+space-punctuation：中文。中文(中文)中文。中文。中文(中文)中文。
++space-punctuation:中文。中文(中文)中文。中文。中文(中文)中文。
  
 -space-quotations: a " hello world " b 中文
-+space-quotations：a “hello world” b 中文
++space-quotations:a "hello world" b 中文
  
 -unify-punctuation：中文,中文 （中文） 中文'中文'中文"中文"中文 （中文）（中文）中文 （中文）。
-+unify-punctuation：中文，中文(中文)中文 ‘中文’ 中文 “中文” 中文(中文)(中文)中文(中文)。
++unify-punctuation:中文,中文(中文)中文 '中文' 中文 "中文" 中文(中文)(中文)中文(中文)。
 ```
 </details>
 
