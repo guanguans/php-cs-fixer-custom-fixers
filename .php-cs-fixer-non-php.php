@@ -22,6 +22,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PanguFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
@@ -85,6 +86,7 @@ return (new Config)
         DockerfmtFixer::name() => true,
         DotenvLinterFixer::name() => true,
         JsonFixer::name() => true,
+        PanguFixer::name() => true,
         ShfmtFixer::name() => true,
         SortPackageJsonFixer::name() => true,
         TombiFixer::name() => true,

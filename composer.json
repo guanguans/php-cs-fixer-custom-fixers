@@ -22,6 +22,7 @@
         "lint-md",
         "markdownlint",
         "markdownlint-cli2",
+        "pangu",
         "phpmyadmin-sql-parser",
         "pint",
         "shfmt",

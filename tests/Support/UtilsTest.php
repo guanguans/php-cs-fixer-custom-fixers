@@ -31,6 +31,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PanguFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
@@ -234,6 +235,7 @@ it('can get first see doc for object or class', function (): void {
         LintMdFixer::class => 'https://github.com/lint-md/lint-md',
         MarkdownlintCli2Fixer::class => 'https://github.com/DavidAnson/markdownlint-cli2',
         MarkdownlintFixer::class => 'https://github.com/igorshubovych/markdownlint-cli',
+        PanguFixer::class => 'https://github.com/vinta/pangu.js',
         PintFixer::class => 'https://github.com/laravel/pint',
         ShfmtFixer::class => 'https://github.com/mvdan/sh',
         SortPackageJsonFixer::class => 'https://github.com/keithamus/sort-package-json',

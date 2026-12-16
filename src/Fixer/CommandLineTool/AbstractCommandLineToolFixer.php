@@ -68,6 +68,7 @@ abstract class AbstractCommandLineToolFixer extends AbstractInlineHtmlFixer
 
     /** @api */
     public const TIMEOUT = 'timeout';
+    protected bool $useProcessOutput = false;
 
     /**
      * @throws \JsonException
@@ -84,7 +85,7 @@ abstract class AbstractCommandLineToolFixer extends AbstractInlineHtmlFixer
             throw new ProcessFailedException($process, $this);
         }
 
-        return $this->getTemporaryMirrorFile()->getContents();
+        return $this->useProcessOutput ? $process->getOutput() : $this->getTemporaryMirrorFile()->getContents();
     }
 
     protected function makeProcess(): Process

@@ -21,6 +21,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\DotenvLinterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\LintMdFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintCli2Fixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\MarkdownlintFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PanguFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
@@ -93,6 +94,7 @@ return ECSConfig::configure()
         DockerfmtFixer::class,
         DotenvLinterFixer::class,
         JsonFixer::class,
+        PanguFixer::class,
         ShfmtFixer::class,
         SortPackageJsonFixer::class,
         TombiFixer::class,
