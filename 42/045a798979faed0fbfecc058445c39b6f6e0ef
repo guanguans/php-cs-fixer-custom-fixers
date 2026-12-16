@@ -1,0 +1,76 @@
+src/Fixer/CommandLineTool/TyposFixer.php
+  h_f374ed0b3ee0f5 25,61-68
+src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+  s_46c6b4ca03deed::t_0a74d5516b42c2 238
+  s_46c6b4ca03deed::t_4af5c9fb7758ff 228-237,239
+  s_46c6b4ca03deed::t_82407a000765eb 240-241
+  s_46c6b4ca03deed::t_bae0db8c876559 220
+src/Fixer/CommandLineTool/YamlfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/SortPackageJsonFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/TombiFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/ShfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/DotenvLinterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/TextlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/MarkdownlintFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AutocorrectFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/MarkdownlintCli2Fixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/PintFixer.php
+  s_46c6b4ca03deed::t_5145d63ffce78b 32-41,43-44
+  s_46c6b4ca03deed::t_c2ae209db2d32e 45
+  s_46c6b4ca03deed::t_8e9ecedd0c5c84 42
+  s_46c6b4ca03deed::t_2b7255fb2abf02 27
+src/Fixer/CommandLineTool/XmllintFixer.php
+  h_f374ed0b3ee0f5 29
+src/Fixer/CommandLineTool/SqlfluffFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/LintMdFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/PanguFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/DockerfmtFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/SqruffFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/BladeFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/FtfyFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/ZhlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 19-20,26
+  s_46c6b4ca03deed::t_8e6a834f9a0096 55
+  s_46c6b4ca03deed::t_d45e69137999a6 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42045a798979faed0fbfecc058445c39b6f6e0ef",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_46c6b4ca03deed": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797413852985",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
