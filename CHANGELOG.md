@@ -8,6 +8,15 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+<a name="1.3.9"></a>
+## [1.3.9] - 2026-12-16
+### ✨ Features
+- **fixer:** add FtfyFixer command-line tool fixer ([3a6048e](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/3a6048e))
+
+### 💅 Code Refactorings
+- **command-line-tool:** rename useProcessOutput to isUsingProcessOutput ([45fb418](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/45fb418))
+
+
 <a name="1.3.8"></a>
 ## [1.3.8] - 2026-12-16
 ### ✨ Features
@@ -363,7 +372,8 @@ All notable changes to this project will be documented in this file.
 - Merge pull request [#1](https://github.com/guanguans/php-cs-fixer-custom-fixers/issues/1) from guanguans/dependabot/github_actions/actions/cache-5
 
 
-[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.8...HEAD
+[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.9...HEAD
+[1.3.9]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.8...1.3.9
 [1.3.8]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.7...1.3.8
 [1.3.7]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.6...1.3.7
 [1.3.6]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.5...1.3.6
