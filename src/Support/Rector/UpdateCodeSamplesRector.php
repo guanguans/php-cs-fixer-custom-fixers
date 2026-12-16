@@ -1,5 +1,6 @@
 <?php
 
+/** @noinspection PhpMultipleClassDeclarationsInspection */
 /** @noinspection EfferentObjectCouplingInspection */
 /** @noinspection PhpUnusedAliasInspection */
 declare(strict_types=1);

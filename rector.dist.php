@@ -23,11 +23,11 @@ use Guanguans\RectorRules\Rector\FunctionLike\RenameGarbageParamNameRector;
 use Guanguans\RectorRules\Rector\Scalar\ScalarValueToConstFetchRector;
 use Guanguans\RectorRules\Rector\String_\StringToClassConstantRector;
 use Guanguans\RectorRules\Support\Utils as RectorRulesUtils;
+use Guanguans\RectorRules\ValueObject\FuncCallToStaticCall;
 use Illuminate\Support\Str;
 use PhpCsFixer\Preg;
 use Rector\CodeQuality\Rector\LogicalAnd\LogicalToBooleanRector;
 use Rector\CodingStyle\Rector\Assign\SplitDoubleAssignRector;
-use Rector\CodingStyle\Rector\ClassLike\NewlineBetweenClassLikeStmtsRector;
 use Rector\Config\RectorConfig;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodRector;
 use Rector\DowngradePhp74\Rector\Array_\DowngradeArraySpreadRector;
@@ -43,7 +43,6 @@ use Rector\PHPUnit\Set\PHPUnitSetList;
 use Rector\Renaming\Rector\FuncCall\RenameFunctionRector;
 use Rector\Set\ValueObject\DowngradeLevelSetList;
 use Rector\Set\ValueObject\SetList;
-use Rector\Transform\ValueObject\FuncCallToStaticCall;
 use Rector\TypeDeclarationDocblocks\Rector\Property\MergePhpstanDocTagIntoNativeRector;
 use Rector\ValueObject\PhpVersion;
 
@@ -68,7 +67,6 @@ return RectorConfig::configure()
 
         /** @see SortListItemOfSameScalarTypeRector */
         LogicalToBooleanRector::class,
-        NewlineBetweenClassLikeStmtsRector::class,
         PreferPHPUnitThisCallRector::class,
         SplitDoubleAssignRector::class,
     ])
@@ -151,7 +149,6 @@ return RectorConfig::configure()
         SetList::NAMED_ARGS,
         // SetList::CARBON,
         SetList::RECTOR_PRESET,
-        SetList::PHP_POLYFILLS,
     ])
     ->withRules([
         // UpdateCodeSamplesRector::class,
