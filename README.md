@@ -662,7 +662,7 @@ Risky: it depends on the configuration of `pint`.
 
 Configuration options:
 
-- `command` (`string[]`): the command to run and its arguments listed as separate entries; defaults to `['php', 'vendor/bin/pint']`
+- `command` (`string[]`): the command to run and its arguments listed as separate entries; defaults to `['php', '-d', 'xdebug.mode=off', 'vendor/bin/pint']`
 - `cwd` (`null`, `string`): the working directory or null to use the working dir of the current PHP process; defaults to `null`
 - `env` (`array`): the environment variables or null to use the same environment as the current PHP process; defaults to `[]`
 - `extensions` (`string[]`): the supported file extensions are used for formatting; defaults to `['php']`

@@ -79,7 +79,7 @@ final class PintFixer extends AbstractCommandLineToolFixer implements Dependency
      */
     protected function defaultCommand(): array
     {
-        return [php_binary(), "vendor/bin/{$this->getDependencyName()}"];
+        return [php_binary(), '-d', 'xdebug.mode=off', "vendor/bin/{$this->getDependencyName()}"];
     }
 
     protected function requiredOptions(): array
