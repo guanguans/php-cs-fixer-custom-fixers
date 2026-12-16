@@ -1,0 +1,130 @@
+src/Fixer/CommandLineTool/DotenvLinterFixer.php
+  h_f374ed0b3ee0f5 21,87
+src/Fixer/CommandLineTool/MarkdownlintFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixers.php
+  h_f374ed0b3ee0f5 69
+src/Fixer/Concern/DefinitionOfExtensions.php
+  h_f374ed0b3ee0f5 16,41-42,58-59
+src/Fixer/CommandLineTool/TombiFixer.php
+  s_46c6b4ca03deed::t_02fef964bd9cf0 89
+  h_f374ed0b3ee0f5 22
+baselines/return.type.neon
+  h_f374ed0b3ee0f5 16,51,56,61
+src/Fixer/CommandLineTool/AutocorrectFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/BladeFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 220,228-232,234-235
+  s_46c6b4ca03deed::t_758d63851de304 233
+src/Fixer/CommandLineTool/SqlfluffFixer.php
+  s_46c6b4ca03deed::t_0b02cd7e17285c 74
+  h_f374ed0b3ee0f5 21
+rector.dist.php
+  s_46c6b4ca03deed::t_f4605f4ca4a082 83
+src/Fixer/CommandLineTool/Concern/ConfigurableOfCommand.php
+  s_46c6b4ca03deed::t_5222ad044c2ba7 107
+  s_46c6b4ca03deed::t_71206641ccf69a 108
+  s_46c6b4ca03deed::t_82c761e1fe2a38 109
+  s_46c6b4ca03deed::t_088dbb58cc1d0a 115-138
+  s_46c6b4ca03deed::t_b32c0ff282f5ac 48-51
+  h_f374ed0b3ee0f5 104-105
+src/Fixer/InlineHtml/SqlOfPhpmyadminSqlParserFixer.php
+  h_f374ed0b3ee0f5 16,36,39,58
+  s_46c6b4ca03deed::t_f9fff4c7753d88 38
+  s_46c6b4ca03deed::t_3ce3bc7cbfb31c 18
+src/Fixer/CommandLineTool/TextlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Support/ComposerScripts.php
+  h_f374ed0b3ee0f5 22,221,288,530,540
+tests/FixersTest.php
+  h_f374ed0b3ee0f5 30
+src/Fixer/CommandLineTool/DockerfmtFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/Concern/DependencyComposerCommand.php
+  s_46c6b4ca03deed::t_c6881162cdcc34 32
+  s_46c6b4ca03deed::t_fe52b07217d987 43
+  s_46c6b4ca03deed::t_ad682b7eb3ead8 24
+  s_46c6b4ca03deed::t_6c62a86362c63b 41
+  s_46c6b4ca03deed::t_6f0bd9561c30b7 31,34
+  s_46c6b4ca03deed::t_ebe7fe9fcb9f32 23,26-29,36-40,42
+  s_46c6b4ca03deed::t_1bcc6246e9b4e6 33
+  h_f374ed0b3ee0f5 14,17-18,21,35
+  s_46c6b4ca03deed::t_e42973f9315fb0 19
+  s_46c6b4ca03deed::t_843aea10d45495 25
+  s_46c6b4ca03deed::t_f23a97294a9483 30
+src/Fixer/CommandLineTool/SqruffFixer.php
+  s_46c6b4ca03deed::t_badfbc3dae9f6b 74
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/LintMdFixer.php
+  h_f374ed0b3ee0f5 22
+src/Fixer/CommandLineTool/SortPackageJsonFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/XmllintFixer.php
+  h_f374ed0b3ee0f5 29
+src/Fixer/InlineHtml/SqlOfDoctrineSqlFormatterFixer.php
+  s_46c6b4ca03deed::t_75265ee8054f31 34
+  h_f374ed0b3ee0f5 18,20,32,35,39
+src/Fixer/CommandLineTool/ZhlintFixer.php
+  h_f374ed0b3ee0f5 23
+src/Fixer/CommandLineTool/PanguFixer.php
+  s_46c6b4ca03deed::t_a5c4623d0fb83d 69
+  h_f374ed0b3ee0f5 21
+src/Contract/DependencyContract.php
+  s_46c6b4ca03deed::t_63a2158963b2e2 21
+  h_f374ed0b3ee0f5 19
+  s_46c6b4ca03deed::t_8dd44ba3da8541 22
+src/Fixer/CommandLineTool/ShfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/FtfyFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/YamlfmtFixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  s_46c6b4ca03deed::t_24b3b0e34f20cc 54
+  s_46c6b4ca03deed::t_d45e69137999a6 58
+  h_f374ed0b3ee0f5 19,25
+src/Exception/ProcessFailedException.php
+  h_f374ed0b3ee0f5 67
+src/Fixer/Concern/DependencyName.php
+  h_f374ed0b3ee0f5 17,23
+src/Fixer/CommandLineTool/MarkdownlintCli2Fixer.php
+  h_f374ed0b3ee0f5 21
+src/Fixer/CommandLineTool/TyposFixer.php
+  h_f374ed0b3ee0f5 25,61-68
+src/Fixer/CommandLineTool/PintFixer.php
+  s_46c6b4ca03deed::t_88142fb7b90b5c 87
+  s_46c6b4ca03deed::t_840f44f11c7fc9 36
+  s_46c6b4ca03deed::t_0ae5f887084437 89
+  s_46c6b4ca03deed::t_900ecf26d80456 34
+  s_46c6b4ca03deed::t_5145d63ffce78b 35,37
+  h_f374ed0b3ee0f5 17,28
+  s_46c6b4ca03deed::t_d64d735ec47681 88
+  s_46c6b4ca03deed::t_b8b8f9c71f6418 86
+  s_46c6b4ca03deed::t_c2ae209db2d32e 38
+  s_46c6b4ca03deed::t_f4e0d594556c40 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "41ef013fe117cf739d390e6da24448a14c826a76",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_46c6b4ca03deed": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797413852985",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
