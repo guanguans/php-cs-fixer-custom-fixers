@@ -1,0 +1,28 @@
+src/Fixer/CommandLineTool/SqlFormatterFixer.php
+  s_c3ae6bf56dfa24::t_0ab2a4e878d02d 22
+  s_c3ae6bf56dfa24::t_1699c2812a4540 38
+  s_c3ae6bf56dfa24::t_be279b1271a74e 47
+  s_c3ae6bf56dfa24::t_77160461f8a4e8 52-53,59-66,69
+  h_f374ed0b3ee0f5 1-21,23-37,39-46,48-51,54-58,67-68,70-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f3e64cb953889bf6e5e0cc164a81ab5665c19d0",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_c3ae6bf56dfa24": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797403892842",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
