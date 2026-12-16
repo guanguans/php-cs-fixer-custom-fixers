@@ -8,6 +8,18 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+<a name="1.3.7"></a>
+## [1.3.7] - 2026-12-16
+### ✨ Features
+- **fixer:** add PanguFixer for command-line tool integration ([99ec583](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/99ec583))
+
+### 🎨 Styles
+- **ecs:** reformat header comment rule configuration ([b147e25](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/b147e25))
+
+### 📦 Builds
+- **deps:** bump dev dependencies and update rector config ([7673ff6](https://github.com/guanguans/php-cs-fixer-custom-fixers/commit/7673ff6))
+
+
 <a name="1.3.6"></a>
 ## [1.3.6] - 2026-11-25
 ### 🐞 Bug Fixes
@@ -345,7 +357,8 @@ All notable changes to this project will be documented in this file.
 - Merge pull request [#1](https://github.com/guanguans/php-cs-fixer-custom-fixers/issues/1) from guanguans/dependabot/github_actions/actions/cache-5
 
 
-[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.6...HEAD
+[Unreleased]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.7...HEAD
+[1.3.7]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.6...1.3.7
 [1.3.6]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.5...1.3.6
 [1.3.5]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.4...1.3.5
 [1.3.4]: https://github.com/guanguans/php-cs-fixer-custom-fixers/compare/1.3.3...1.3.4
