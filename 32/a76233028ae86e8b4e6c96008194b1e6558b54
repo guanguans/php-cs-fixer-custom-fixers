@@ -1,0 +1,24 @@
+src/Fixer/CommandLineTool/PintFixer.php
+  s_46c6b4ca03deed::t_cb0deeb42a761a 82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "32a76233028ae86e8b4e6c96008194b1e6558b54",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_46c6b4ca03deed": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797413852985",
+        "model": "unknown"
+      },
+      "human_author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
