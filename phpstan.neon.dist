@@ -203,6 +203,7 @@ parameters:
         - identifier: typeCoverage.paramTypeCoverage
         - identifier: typeCoverage.returnTypeCoverage
 
+        - message: '#^Calling putenv\(\) is forbidden, might overwrite existing variables\.$#'
         - message: '#^Cannot call method (all|filter|first|mapWithKeys|tap|trim|replaceMatches)\(\) on mixed\.$#'
         - message: '#^Class Guanguans\\PhpCsFixerCustomFixers\\Fixers does not have a constructor and must be instantiated without any parameters\.$#'
         - message: '#^Function "method_exists\(\)" cannot be used/left in the code$#'

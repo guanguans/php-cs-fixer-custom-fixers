@@ -27,6 +27,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlfluffFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqruffFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TextlintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TombiFixer;
@@ -57,7 +58,9 @@ return (new Config)
         LintMdFixer::name() => true,
         // MarkdownlintCli2Fixer::name() => true,
         MarkdownlintFixer::name() => true,
+        PanguFixer::name() => true,
         // TextlintFixer::name() => true,
+        TyposFixer::name() => true,
         ZhlintFixer::name() => true,
 
         // PintFixer::name() => true,
@@ -74,6 +77,7 @@ return (new Config)
 
         SqlOfDoctrineSqlFormatterFixer::name() => true,
         // SqlOfPhpmyadminSqlParserFixer::name() => true,
+        // SqlFormatterFixer::name() => true,
         // SqruffFixer::name() => true,
         // SqlfluffFixer::name() => true,
         // SqlfluffFixer::name() => [
@@ -86,11 +90,9 @@ return (new Config)
         DockerfmtFixer::name() => true,
         DotenvLinterFixer::name() => true,
         JsonFixer::name() => true,
-        PanguFixer::name() => true,
         ShfmtFixer::name() => true,
         SortPackageJsonFixer::name() => true,
         TombiFixer::name() => true,
-        TyposFixer::name() => true,
         XmllintFixer::name() => true,
         YamlfmtFixer::name() => true,
     ])

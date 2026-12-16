@@ -36,6 +36,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlfluffFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqruffFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TextlintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TombiFixer;
@@ -239,6 +240,7 @@ it('can get first see doc for object or class', function (): void {
         PintFixer::class => 'https://github.com/laravel/pint',
         ShfmtFixer::class => 'https://github.com/mvdan/sh',
         SortPackageJsonFixer::class => 'https://github.com/keithamus/sort-package-json',
+        SqlFormatterFixer::class => 'https://github.com/sql-formatter-org/sql-formatter',
         SqlfluffFixer::class => 'https://github.com/sqlfluff/sqlfluff',
         SqruffFixer::class => 'https://github.com/quarylabs/sqruff',
         TextlintFixer::class => 'https://github.com/textlint/textlint',

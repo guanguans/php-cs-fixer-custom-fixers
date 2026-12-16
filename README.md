@@ -760,6 +760,74 @@ Sample2: configuration(`['options' => ['--quiet' => true]]`)
 </details>
 
 <details>
+<summary><b>SqlFormatterFixer</b></summary>
+
+Format `sql` files using [`sql-formatter`](https://github.com/sql-formatter-org/sql-formatter).
+
+Risky: it depends on the configuration of `sql-formatter`.
+
+Configuration options:
+
+- `command` (`string[]`): the command to run and its arguments listed as separate entries; defaults to `['sql-formatter']`
+- `cwd` (`null`, `string`): the working directory or null to use the working dir of the current PHP process; defaults to `null`
+- `env` (`array`): the environment variables or null to use the same environment as the current PHP process; defaults to `[]`
+- `extensions` (`string[]`): the supported file extensions are used for formatting; defaults to `['sql']`
+- `input` (`null`, `string`): the input as stream resource, scalar or \Traversable, or null for no input; defaults to `null`
+- `options` (`array`): the command options to run listed as separate entries; defaults to `[]`
+- `single_blank_line_at_eof` (`'\n'`, `'\r\n'`, `null`): the line ending to use at the end of the file; defaults to `null`
+- `skip_paths` (`string[]`): list of paths to skip; defaults to `[]`
+- `timeout` (`float`, `int`, `null`): the timeout in seconds or null to disable; defaults to `10`
+
+Sample1: configuration(`default`)
+
+```diff
+-SELECT customer_id, customer_name, COUNT(order_id) as total
+-FROM customers INNER JOIN orders ON customers.customer_id = orders.customer_id
+-GROUP BY customer_id, customer_name
+-HAVING COUNT(order_id) > 5
+-ORDER BY COUNT(order_id) DESC;
++SELECT
++  customer_id,
++  customer_name,
++  COUNT(order_id) as total
++FROM
++  customers
++  INNER JOIN orders ON customers.customer_id = orders.customer_id
++GROUP BY
++  customer_id,
++  customer_name
++HAVING
++  COUNT(order_id) > 5
++ORDER BY
++  COUNT(order_id) DESC;
+```
+
+Sample2: configuration(`['options' => ['--language' => 'mysql']]`)
+
+```diff
+-SELECT customer_id, customer_name, COUNT(order_id) as total
+-FROM customers INNER JOIN orders ON customers.customer_id = orders.customer_id
+-GROUP BY customer_id, customer_name
+-HAVING COUNT(order_id) > 5
+-ORDER BY COUNT(order_id) DESC;
++SELECT
++  customer_id,
++  customer_name,
++  COUNT(order_id) as total
++FROM
++  customers
++  INNER JOIN orders ON customers.customer_id = orders.customer_id
++GROUP BY
++  customer_id,
++  customer_name
++HAVING
++  COUNT(order_id) > 5
++ORDER BY
++  COUNT(order_id) DESC;
+```
+</details>
+
+<details>
 <summary><b>SqlfluffFixer</b></summary>
 
 Format `sql` files using [`sqlfluff`](https://github.com/sqlfluff/sqlfluff).

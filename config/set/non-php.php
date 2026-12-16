@@ -26,6 +26,7 @@ use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\PintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SortPackageJsonFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlfluffFixer;
+use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqlFormatterFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\SqruffFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TextlintFixer;
 use Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TombiFixer;
@@ -80,7 +81,9 @@ return ECSConfig::configure()
         LintMdFixer::class,
         // MarkdownlintCli2Fixer::class,
         MarkdownlintFixer::class,
+        PanguFixer::class,
         // TextlintFixer::class,
+        TyposFixer::class,
         ZhlintFixer::class,
 
         // PintFixer::class,
@@ -88,17 +91,16 @@ return ECSConfig::configure()
 
         SqlOfDoctrineSqlFormatterFixer::class,
         // SqlOfPhpmyadminSqlParserFixer::class,
+        // SqlFormatterFixer::class,
         // SqruffFixer::class,
         // SqlfluffFixer::class,
 
         DockerfmtFixer::class,
         DotenvLinterFixer::class,
         JsonFixer::class,
-        PanguFixer::class,
         ShfmtFixer::class,
         SortPackageJsonFixer::class,
         TombiFixer::class,
-        TyposFixer::class,
         XmllintFixer::class,
         YamlfmtFixer::class,
     ]);

@@ -27,6 +27,7 @@
         "pint",
         "shfmt",
         "sort-package-json",
+        "sql-formatter",
         "sqlfluff",
         "sqruff",
         "textlint",
