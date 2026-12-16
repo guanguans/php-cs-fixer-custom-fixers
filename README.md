@@ -142,14 +142,14 @@ Configuration options:
 
 - `configurations` (`array[]`): the configurations of the command line tool fixer; required
 
-Sample1: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample1: configuration(`['configurations' => ['Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer' => ['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer' => ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TyposFixer' => ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ZhlintFixer' => ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
 -(à¸‡'âŒ£')à¸‡
 +(ง'⌣')ง
 ```
 
-Sample2: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample2: configuration(`['configurations' => ['Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer' => ['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer' => ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TyposFixer' => ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ZhlintFixer' => ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
  #!/bin/bash
@@ -166,7 +166,7 @@ Sample2: configuration(`['configurations' => [['command' => ['ftfy'], 'options' 
  done
 ```
 
-Sample3: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample3: configuration(`['configurations' => ['Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer' => ['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer' => ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TyposFixer' => ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ZhlintFixer' => ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
 -nd
@@ -177,7 +177,7 @@ Sample3: configuration(`['configurations' => [['command' => ['ftfy'], 'options' 
 +style
 ```
 
-Sample4: configuration(`['configurations' => [['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
+Sample4: configuration(`['configurations' => ['Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\FtfyFixer' => ['command' => ['ftfy'], 'options' => [], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_using_process_output' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ShfmtFixer' => ['command' => ['shfmt'], 'options' => ['--write' => true], 'extensions' => ['sh', 'bats'], 'is_post_temporary_mirror_file_path_command' => true], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\TyposFixer' => ['command' => ['typos'], 'options' => ['--config' => '.typos.toml', '--no-check-filenames' => true, '--write-changes' => true], 'extensions' => ['*']], 'Guanguans\PhpCsFixerCustomFixers\Fixer\CommandLineTool\ZhlintFixer' => ['command' => ['zhlint'], 'options' => ['--fix' => true], 'extensions' => ['txt', 'text', 'md', 'markdown'], 'is_temporary_mirror_file_created_in_original_directory' => true]]]`)
 
 ```diff
 -3 minute(s) left 中文

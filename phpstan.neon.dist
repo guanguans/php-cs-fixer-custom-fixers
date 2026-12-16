@@ -219,7 +219,8 @@ parameters:
         -
             path: src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
             messages:
-                - '#^Call to an undefined method Guanguans\\PhpCsFixerCustomFixers\\Fixer\\AbstractFixer\:\:(defaultCommand|defaultExtensions|requiredOptions)\(\)\.$#'
+                - '#^Cannot access offset 0 on mixed\.$#'
+                - '#^Cannot call method (defaultCommand|defaultExtensions|requiredOptions|getCode|getCodeSamples|getDefinition)\(\) on mixed\.$#'
                 - '#^Method Guanguans\\PhpCsFixerCustomFixers\\Fixer\\CommandLineTool\\AbstractCommandLineToolFixer@anonymous/Fixer/CommandLineTool/AggregateCommandLineToolFixer\.php\:\d+\:\:fixerOptionOf.*\(\) is unused\.$#'
                 - '#^Offset ''short_name'' does not exist on array\{command\: list\<string\>, options\: array\<string, bool\|\(callable\(\)\: mixed&JsonSerializable\)\|float\|int\|\(list\<bool\|\(callable\(\)\: mixed&JsonSerializable\)\|float\|int\|string\|null\>\)\|string\|null\>, cwd\: string\|null, env\: array\<string, string\>, input\: string\|null, timeout\: float\|int\|null, extensions\: non\-empty\-list\<string\>\}\.$#'
                 - '#^Property Guanguans\\PhpCsFixerCustomFixers\\Fixer\\CommandLineTool\\AggregateCommandLineToolFixer\:\:\$commandLineToolFixers \(non\-empty\-array\<string, Guanguans\\PhpCsFixerCustomFixers\\Fixer\\CommandLineTool\\AbstractCommandLineToolFixer\>\) does not accept mixed\.$#'

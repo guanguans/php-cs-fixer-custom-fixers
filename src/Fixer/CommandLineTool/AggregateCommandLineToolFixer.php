@@ -74,31 +74,19 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
     public static function configurationSample(): array
     {
         return [
-            self::CONFIGURATIONS => [
-                [
-                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(FtfyFixer::make()),
-                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(FtfyFixer::make()),
-                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call(FtfyFixer::make()),
-                    self::IS_USING_PROCESS_OUTPUT => true,
-                ],
-                [
-                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(ShfmtFixer::make()),
-                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(ShfmtFixer::make()),
-                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call(ShfmtFixer::make()),
-                    self::IS_POST_TEMPORARY_MIRROR_FILE_PATH_COMMAND => true,
-                ],
-                [
-                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(TyposFixer::make()),
-                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(TyposFixer::make()),
-                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call(TyposFixer::make()),
-                ],
-                [
-                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call(ZhlintFixer::make()),
-                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call(ZhlintFixer::make()),
-                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call(ZhlintFixer::make()),
-                    self::IS_TEMPORARY_MIRROR_FILE_CREATED_IN_ORIGINAL_DIRECTORY => true,
-                ],
-            ],
+            self::CONFIGURATIONS => collect([
+                FtfyFixer::class => [self::IS_USING_PROCESS_OUTPUT => true],
+                ShfmtFixer::class => [self::IS_POST_TEMPORARY_MIRROR_FILE_PATH_COMMAND => true],
+                TyposFixer::class => [],
+                ZhlintFixer::class => [self::IS_TEMPORARY_MIRROR_FILE_CREATED_IN_ORIGINAL_DIRECTORY => true],
+            ])->map(
+                /** @param class-string<AbstractCommandLineToolFixer> $fixerClass */
+                static fn (array $configuration, string $fixerClass): array => [
+                    AbstractCommandLineToolFixer::COMMAND => (fn (): array => $this->defaultCommand())->call($fixerClass::make()),
+                    AbstractCommandLineToolFixer::OPTIONS => (fn (): array => $this->requiredOptions())->call($fixerClass::make()),
+                    AbstractInlineHtmlFixer::EXTENSIONS => (fn (): array => $this->defaultExtensions())->call($fixerClass::make()),
+                ] + $configuration
+            )->all(),
         ];
     }
 
@@ -131,28 +119,17 @@ final class AggregateCommandLineToolFixer extends AbstractConfigurableFixer
     {
         return new FixerDefinition(
             $summary = 'Format `any` files.',
-            [
-                new FileSpecificCodeSample(
-                    FtfyFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
-                    FtfyFixer::make(),
-                    self::configurationSample()
-                ),
-                new FileSpecificCodeSample(
-                    ShfmtFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
-                    ShfmtFixer::make(),
-                    self::configurationSample()
-                ),
-                new FileSpecificCodeSample(
-                    TyposFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
-                    TyposFixer::make(),
-                    self::configurationSample()
-                ),
-                new FileSpecificCodeSample(
-                    ZhlintFixer::make()->getDefinition()->getCodeSamples()[0]->getCode(),
-                    ZhlintFixer::make(),
-                    self::configurationSample()
-                ),
-            ],
+            collect(self::configurationSample()[self::CONFIGURATIONS])
+                ->keys()
+                ->map(
+                    /** @param class-string<AbstractCommandLineToolFixer> $fixerClass */
+                    static fn (string $fixerClass): FileSpecificCodeSample => new FileSpecificCodeSample(
+                        $fixerClass::make()->getDefinition()->getCodeSamples()[0]->getCode(),
+                        $fixerClass::make(),
+                        self::configurationSample()
+                    )
+                )
+                ->all(),
             $summary,
             'It depends on the configuration.'
         );

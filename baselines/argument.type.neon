@@ -1,4 +1,4 @@
-# total 3 errors
+# total 9 errors
 
 parameters:
     ignoreErrors:
@@ -8,11 +8,31 @@ parameters:
             path: ../src/Fixer/AbstractConfigurableFixer.php
 
         -
+            message: '#^Parameter \#1 \$code of class Guanguans\\PhpCsFixerCustomFixers\\FixerDefinition\\FileSpecificCodeSample constructor expects string, mixed given\.$#'
+            count: 1
+            path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+
+        -
             message: '#^Parameter \#1 \$configuration of method Guanguans\\PhpCsFixerCustomFixers\\Fixer\\AbstractConfigurableFixer\:\:configure\(\) expects array\<string, mixed\>, array given\.$#'
             count: 1
             path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
 
         -
             message: '#^Parameter \#1 \$fixers of static method PhpCsFixer\\Utils\:\:sortFixers\(\) expects list\<PhpCsFixer\\Fixer\\FixerInterface\>, array given\.$#'
+            count: 1
+            path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+
+        -
+            message: '#^Parameter \#1 \$newThis of method Closure\:\:call\(\) expects object, mixed given\.$#'
+            count: 3
+            path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+
+        -
+            message: '#^Parameter \#2 \$codeSamples of class PhpCsFixer\\FixerDefinition\\FixerDefinition constructor expects list\<PhpCsFixer\\FixerDefinition\\CodeSampleInterface\>, array given\.$#'
+            count: 1
+            path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+
+        -
+            message: '#^Parameter \#2 \$fixer of class Guanguans\\PhpCsFixerCustomFixers\\FixerDefinition\\FileSpecificCodeSample constructor expects Guanguans\\PhpCsFixerCustomFixers\\Fixer\\AbstractFixer, mixed given\.$#'
             count: 1
             path: ../src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
