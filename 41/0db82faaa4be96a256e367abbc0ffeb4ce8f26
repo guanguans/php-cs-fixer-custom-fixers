@@ -1,0 +1,36 @@
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 88
+  s_5189e6216372a8::t_33321d0560e85d 71
+src/Fixer/CommandLineTool/AggregateCommandLineToolFixer.php
+  s_5189e6216372a8::t_d70bbc029ef9f2 65
+  s_5189e6216372a8::t_9e6176ef002bec 355
+  s_5189e6216372a8::t_0a8bbd7cabd950 351-354,356-360
+  h_f374ed0b3ee0f5 66
+  s_5189e6216372a8::t_678804a4db0f96 348-350
+  h_f374ed0b3ee0f5 67,340-347
+src/Fixer/CommandLineTool/FtfyFixer.php
+  h_f374ed0b3ee0f5 27
+src/Fixer/CommandLineTool/PanguFixer.php
+  h_f374ed0b3ee0f5 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "410db82faaa4be96a256e367abbc0ffeb4ce8f26",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_5189e6216372a8": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797411842655",
+        "model": "unknown"
+      },
+      "human_author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
