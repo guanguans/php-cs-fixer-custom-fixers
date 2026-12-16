@@ -1,0 +1,49 @@
+composer.json
+  s_5189e6216372a8::t_2950eb825719b7 22
+src/Fixer/CommandLineTool/FtfyFixer.php
+  s_5189e6216372a8::t_80328b2f8a6910 22
+  h_f374ed0b3ee0f5 1-21,23-26,28-47,49-57,60,63-72,74-82
+  s_5189e6216372a8::t_c466d8bceff029 27
+  s_5189e6216372a8::t_3aae67a4bae3a8 59
+  s_5189e6216372a8::t_c896e385e14cc0 73
+  s_5189e6216372a8::t_815fe4a239441e 48
+  s_c3ae6bf56dfa24::t_1badd74773d252 58,61-62
+tests/Feature/CommandLineTool/FtfyFixerTest.php
+  h_f374ed0b3ee0f5 1-41,43-44,46-49
+  s_5189e6216372a8::t_1ce4ec64b42931 42
+  s_5189e6216372a8::t_f8cc15c6495ad5 45
+tests/Support/UtilsTest.php
+  h_f374ed0b3ee0f5 237
+  s_5189e6216372a8::t_1738af3dc6d119 31
+README.md
+  h_f374ed0b3ee0f5 418-451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b2d7841472a6ed76baf6572abe8d48279ff1aff5",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_5189e6216372a8": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797411842655",
+        "model": "unknown"
+      },
+      "human_author": null
+    },
+    "s_c3ae6bf56dfa24": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797403892842",
+        "model": "unknown"
+      },
+      "human_author": "guanguans <ityaozm@gmail.com>"
+    }
+  }
+}
