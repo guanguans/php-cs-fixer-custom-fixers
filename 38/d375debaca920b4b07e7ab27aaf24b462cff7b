@@ -1,0 +1,52 @@
+tests/Feature/CommandLineTool/PanguFixerTest.php
+  h_f374ed0b3ee0f5 1-40,47-49
+  s_5709d267eae303::t_8f55996ed8aa06 42
+  s_5709d267eae303::t_13f520d4b7edb9 41,43-44,46
+  s_5709d267eae303::t_f9cd6912971a06 45
+src/Fixer/CommandLineTool/PanguFixer.php
+  s_5709d267eae303::t_fb3052c45707f7 48
+  s_5709d267eae303::t_84c0ea64651d52 22
+  s_5709d267eae303::t_243e578785e77f 28
+  s_5709d267eae303::t_4471fcf9fa9e5a 39
+  s_5709d267eae303::t_02f0c16c92a6ce 58-59,61-62
+  s_5709d267eae303::t_dab935814bce0d 78
+  s_5709d267eae303::t_1bf8dfdfc9f19b 73
+  h_f374ed0b3ee0f5 1-21,23-27,29-38,40-47,49-57,60,63-72,74-77,79-80
+composer.json
+  s_5709d267eae303::t_2bbab0c9b0b64e 25
+.php-cs-fixer-non-php.php
+  h_f374ed0b3ee0f5 25
+  h_f374ed0b3ee0f5 89
+config/set/non-php.php
+  h_f374ed0b3ee0f5 24
+  h_f374ed0b3ee0f5 97
+tests/Support/UtilsTest.php
+  s_5709d267eae303::t_64dca22715af9a 238
+  h_f374ed0b3ee0f5 34
+README.md
+  h_f374ed0b3ee0f5 581-614
+src/Fixer/CommandLineTool/AbstractCommandLineToolFixer.php
+  h_f374ed0b3ee0f5 71
+  s_5709d267eae303::t_34ce98bcd58a70 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38d375debaca920b4b07e7ab27aaf24b462cff7b",
+  "prompts": {},
+  "humans": {
+    "h_f374ed0b3ee0f5": {
+      "author": "guanguans <ityaozm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_5709d267eae303": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797396154915",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
